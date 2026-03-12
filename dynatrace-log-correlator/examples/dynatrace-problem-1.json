@@ -1,0 +1,41 @@
+{
+  "id": "8576847290432",
+  "title": "High memory consumption detected",
+  "displayName": "Memory Leak in UserService",
+  "rootCauseEntity": {
+    "id": "SERVICE-1234",
+    "type": "SERVICE",
+    "name": "user-service",
+    "serviceName": "user-service"
+  },
+  "affectedEntity": {
+    "id": "SERVICE-1234",
+    "type": "SERVICE",
+    "name": "user-service",
+    "serviceName": "user-service",
+    "kubernetesNamespace": "production",
+    "kubernetesCluster": "us-east-prod"
+  },
+  "affectedEntities": [
+    {
+      "id": "SERVICE-1234",
+      "type": "SERVICE",
+      "name": "user-service",
+      "serviceName": "user-service",
+      "kubernetesNamespace": "production"
+    }
+  ],
+  "startTime": "2024-03-12T10:45:00Z",
+  "endTime": "2024-03-12T10:55:00Z",
+  "spanId": "span-abc123def456",
+  "traceId": "trace-xyz789abc123",
+  "tags": {
+    "environment": "production",
+    "team": "platform",
+    "alert": "memory-high"
+  },
+  "customDimensions": {
+    "region": "us-east-1",
+    "datacenter": "us-east-1a"
+  }
+}

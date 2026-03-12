@@ -1,0 +1,30 @@
+{
+  "id": "9876543210987",
+  "title": "Database connection timeout in payment-processor",
+  "displayName": "Payment Service Degradation",
+  "rootCauseEntity": {
+    "id": "SERVICE-5678",
+    "type": "SERVICE",
+    "name": "payment-processor"
+  },
+  "affectedEntity": {
+    "id": "SERVICE-5678",
+    "type": "SERVICE",
+    "name": "payment-processor",
+    "serviceName": "payment-processor",
+    "kubernetesNamespace": "production",
+    "kubernetesCluster": "eu-west-prod"
+  },
+  "rootCause": {
+    "description": "Connection pool exhausted, unable to acquire database connection within timeout",
+    "message": "Database connection timeout after 30000ms waiting for available connection"
+  },
+  "startTime": "2024-03-12T14:20:00Z",
+  "endTime": "2024-03-12T14:35:00Z",
+  "tags": {
+    "environment": "production",
+    "service": "payment",
+    "severity": "high",
+    "team": "fintech"
+  }
+}

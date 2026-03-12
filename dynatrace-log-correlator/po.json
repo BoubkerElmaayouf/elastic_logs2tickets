@@ -1,0 +1,14 @@
+{
+  "@timestamp": "2026-03-12T13:20:26.249Z",
+  "log.level": "INFO",
+  "message": "moving index [.internal.alerts-observability.apm.alerts-default-000001] from [{\"phase\":\"hot\",\"action\":\"unfollow\",\"name\":\"branch-check-unfollow-prerequisites\"}] to [{\"phase\":\"hot\",\"action\":\"rollover\",\"name\":\"check-rollover-ready\"}] in policy [.alerts-ilm-policy]",
+  "ecs.version": "1.2.0",
+  "service.name": "ES_ECS",
+  "event.dataset": "elasticsearch.server",
+  "process.thread.name": "elasticsearch[3b5b0e8106c4][masterService#updateTask][T#1]",
+  "log.logger": "org.elasticsearch.xpack.ilm.IndexLifecycleTransition",
+  "elasticsearch.cluster.uuid": "wVOYH0mCRNW0ZNaSeEQKQA",
+  "elasticsearch.node.id": "K_BGptp5TYSXsB1uRxUdqw",
+  "elasticsearch.node.name": "3b5b0e8106c4",
+  "elasticsearch.cluster.name": "docker-cluster"
+}

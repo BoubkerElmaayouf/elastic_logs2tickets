@@ -1,0 +1,24 @@
+{
+  "id": "5432109876543",
+  "title": "Anomaly detected in API response times",
+  "startTime": "2024-03-12T08:15:30Z",
+  "endTime": "2024-03-12T08:30:15Z",
+  "affectedEntities": [
+    {
+      "name": "api-gateway",
+      "type": "SERVICE"
+    },
+    {
+      "name": "auth-service",
+      "type": "SERVICE"
+    }
+  ],
+  "rootCause": {
+    "message": "Unexpected latency spike observed in upstream service calls"
+  },
+  "tags": {
+    "region": "eu-central",
+    "cluster": "secondary-eu",
+    "namespace": "staging"
+  }
+}

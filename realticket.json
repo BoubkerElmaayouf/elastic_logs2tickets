@@ -1,0 +1,31 @@
+▲ Dynatrace Problem Alert
+Problem: Failure rate increase Severity:Status: OPEN ProblemUrl: https://dynatrace-managed.bank.int/e/6f9dca3c-03b........:
+OPEN Problem P-26033642 in environment production
+Problem detected at: 14:26 (WET) 10.03.2026
+2 impacted services
+Web service
+TokenCacheApiController Failure rate increase
+318 requests/min impacted
+by a failure rate increase to 65%
+Service method: All methods affected
+dt.entity.cloud_application_namespace: [CLOUD_APPLICATION_NAMESPACE-57917D0981D9EF]
+dt.entity.kubernetes_cluster:
+[KUBERNETES_CLUSTER-1E20B7889D46***E5]
+k8s.cluster.name: [BackBaseClusterN1]
+k8s.cluster.uid: [**f0f****-****-4964-****-********]
+k8s.namespace.name: [backbase-n1]
+Root cause
+Web request service Netty on 0.0.0.0:8080
+
+
+Dynatrace problem detected
+→ Dynatrace webhook calls your Node.js service
+→ Node.js extracts fields
+→ Node.js queries Elasticsearch
+→ Node.js displays results
+---------- this is the final step of the process: -------------
+→ Node.js create GLPI ticket / adds logs to the ticket
+
+what i want you to do is to not create the code but to make the _search query work
+we already have the fileds from dynatrace, with this fileds we are going to find the logs form elasticsearch and add them to the ticket.
+
